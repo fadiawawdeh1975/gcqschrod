@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "gcqschrod: Runge-Kutta generalized convolution quadrature on graded meshes for the Schroedinger equation with point interactions"
+version: 1.0.0
+date-released: 2026-12-03
+license: GPL-3.0-or-later
+authors:
+  - family-names: Awawdeh
+    given-names: Fadi
+    affiliation: "The Hashemite University"
+  - family-names: Saleh
+    given-names: Remah
+    affiliation: "The Hashemite University"
+preferred-citation:
+  type: article
+  title: "Fast Oblivious Convolution Quadrature on Graded Meshes for Schroedinger Equations with Point Interactions"
+  authors:
+    - family-names: Awawdeh
+      given-names: Fadi
+    - family-names: Saleh
+      given-names: Remah
+  status: submitted
