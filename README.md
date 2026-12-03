@@ -48,8 +48,8 @@ with $h_m$ the corrected coupling term. The self-interaction kernel
 Python 3.10 or later.
 
 ```bash
-git clone https://github.com/<user>/<repository>.git
-cd <repository>
+git clone https://github.com/fadiawawdeh1975/gcqschrod.git
+cd gcqschrod
 pip install -e ".[figures,test]"
 ```
 
